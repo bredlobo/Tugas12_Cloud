@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import {
   Award,
   BookOpen,
@@ -6,16 +6,12 @@ import {
   Code2,
   FileCode,
   GraduationCap,
-  Info,
-  Mail,
   Users,
 } from 'lucide-react';
 import PageHeader from '../components/PageHeader';
 import { groupInfo, teamMembers } from '../data/teamData';
 
 export default function TeamPage() {
-  const [showEditHint, setShowEditHint] = useState(true);
-
   return (
     <div className="pb-16">
       <PageHeader
@@ -31,42 +27,6 @@ export default function TeamPage() {
       />
 
       <div className="mx-auto mt-8 max-w-7xl space-y-8 px-4 sm:px-6 lg:px-8">
-        {/* Helper Banner for Easy Customization */}
-        {showEditHint && (
-          <div className="flex flex-col justify-between gap-4 rounded-2xl border border-blue-200 bg-blue-50/70 p-4 sm:flex-row sm:items-center sm:px-5">
-            <div className="flex items-start gap-3">
-              <Info className="mt-0.5 h-5 w-5 shrink-0 text-blue-600" />
-              <div className="text-xs leading-relaxed text-slate-700 sm:text-sm">
-                <span className="font-bold text-slate-900">Panduan Pengisian Cepat:</span> Seluruh
-                placeholder{' '}
-                <code className="rounded bg-white px-1.5 py-0.5 font-mono text-xs font-semibold text-blue-700 ring-1 ring-blue-200">
-                  [Nama Anggota]
-                </code>
-                ,{' '}
-                <code className="rounded bg-white px-1.5 py-0.5 font-mono text-xs font-semibold text-blue-700 ring-1 ring-blue-200">
-                  [NIM]
-                </code>
-                , dan{' '}
-                <code className="rounded bg-white px-1.5 py-0.5 font-mono text-xs font-semibold text-blue-700 ring-1 ring-blue-200">
-                  [Peran & Kontribusi]
-                </code>{' '}
-                terpusat di satu berkas{' '}
-                <code className="rounded bg-slate-900 px-1.5 py-0.5 font-mono text-xs text-sky-300">
-                  src/data/teamData.js
-                </code>{' '}
-                agar mudah diperbarui sebelum di-push ke GitHub.
-              </div>
-            </div>
-            <button
-              type="button"
-              onClick={() => setShowEditHint(false)}
-              className="shrink-0 self-end rounded-lg bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 shadow-sm ring-1 ring-slate-200 hover:bg-slate-50 sm:self-center"
-            >
-              Sembunyikan
-            </button>
-          </div>
-        )}
-
         {/* Group Academic Metadata Card */}
         <section
           aria-label="Identitas Kelompok dan Mata Kuliah"
@@ -198,6 +158,9 @@ export default function TeamPage() {
                   </div>
 
                   <div className="flex items-center gap-3 text-xs text-slate-500">
+                    <span className="font-mono text-[11px] font-medium text-slate-500">
+                      {groupInfo.classCode}
+                    </span>
                     <a
                       href={member.github}
                       target="_blank"
@@ -206,13 +169,6 @@ export default function TeamPage() {
                     >
                       <Code2 className="h-3.5 w-3.5" />
                       GitHub
-                    </a>
-                    <a
-                      href={`mailto:${member.email}`}
-                      className="inline-flex items-center gap-1 font-medium text-slate-600 transition hover:text-blue-600"
-                    >
-                      <Mail className="h-3.5 w-3.5" />
-                      Kontak
                     </a>
                   </div>
                 </div>

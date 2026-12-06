@@ -6,44 +6,25 @@
  */
 
 export const groupInfo = {
-  groupName: '[Nama Kelompok / Kelompok XX]',
+  groupName: 'Kelompok 1',
   courseName: 'Komputasi Awan dan Terdistribusi',
   assignmentTitle: 'Tugas 12 — Cloud Front-End & Global Edge Deployment',
-  classCode: '[Kelas, misal: TI-5A]',
-  lecturer: '[Nama Dosen Pengampu, S.Kom., M.Kom.]',
+  classCode: 'IF-48-06',
+  lecturer: 'Daffa Maulana Hibban',
   semester: 'Semester Ganjil / Semester 5',
-  repositoryUrl: 'https://github.com/username/tugas-12-cloud-computing',
+  repositoryUrl: 'https://github.com/bredlobo/Tugas12_Cloud',
   deploymentPlatform: 'Vercel Global Edge Network',
 };
 
 export const teamMembers = [
   {
     id: 1,
-    name: '[Nama Anggota 1]',
-    nim: '[NIM Anggota 1 — contoh: 220101001]',
-    role: '[Peran & Kontribusi — contoh: Cloud Architect & Deployment Lead]',
-    initials: 'A1',
+    name: 'Aloysius Axel Adriano',
+    nim: '103012400419',
+    role: 'Lead Front-End & UI/UX Engineer',
+    initials: 'AA',
     accentColor: 'from-blue-600 to-indigo-600',
     badgeStyle: 'bg-blue-50 text-blue-700 ring-blue-600/20',
-    summary:
-      'Bertanggung jawab merancang topologi arsitektur front-end di jaringan Edge, mengonfigurasi pipeline CI/CD GitHub ke Vercel, serta memastikan routing SPA berjalan tanpa kendala.',
-    contributions: [
-      'Konfigurasi repositori GitHub, vercel.json rewrite, dan deployment produksi',
-      'Penyusunan halaman Arsitektur Sistem & dokumentasi alur CI/CD',
-      'Pengujian performa build statis (npm run build) dan optimasi aset',
-    ],
-    skills: ['Vercel Edge', 'CI/CD GitHub', 'Cloud Architecture'],
-    github: 'https://github.com/username-anggota-1',
-    email: 'anggota1@mahasiswa.ac.id',
-  },
-  {
-    id: 2,
-    name: '[Nama Anggota 2]',
-    nim: '[NIM Anggota 2 — contoh: 220101002]',
-    role: '[Peran & Kontribusi — contoh: Lead Front-End & UI/UX Engineer]',
-    initials: 'A2',
-    accentColor: 'from-emerald-600 to-teal-600',
-    badgeStyle: 'bg-emerald-50 text-emerald-700 ring-emerald-600/20',
     summary:
       'Merancang sistem desain antarmuka modern yang responsif di perangkat mobile maupun desktop, serta membangun komponen navigasi, kartu metrik, dan halaman Beranda.',
     contributions: [
@@ -52,17 +33,16 @@ export const teamMembers = [
       'Standarisasi tipografi, kontras warna aksesibel, dan navigasi multi-halaman',
     ],
     skills: ['React 18', 'Tailwind CSS', 'Responsive UI'],
-    github: 'https://github.com/username-anggota-2',
-    email: 'anggota2@mahasiswa.ac.id',
+    github: 'https://github.com/bredlobo/Tugas12_Cloud',
   },
   {
-    id: 3,
-    name: '[Nama Anggota 3]',
-    nim: '[NIM Anggota 3 — contoh: 220101003]',
-    role: '[Peran & Kontribusi — contoh: Distributed Systems & Telemetry Developer]',
-    initials: 'A3',
-    accentColor: 'from-violet-600 to-purple-600',
-    badgeStyle: 'bg-violet-50 text-violet-700 ring-violet-600/20',
+    id: 2,
+    name: 'Nafthali Fathania Raissa Putri Yulianto',
+    nim: '103012400217',
+    role: 'Distributed Systems & Telemetry Developer',
+    initials: 'NF',
+    accentColor: 'from-emerald-600 to-teal-600',
+    badgeStyle: 'bg-emerald-50 text-emerald-700 ring-emerald-600/20',
     summary:
       'Mengembangkan simulasi pemantauan status layanan multi-region, visualisasi uptime 30 hari, serta pengujian latensi node terdistribusi menggunakan state lokal.',
     contributions: [
@@ -71,15 +51,32 @@ export const teamMembers = [
       'Pemodelan data metrik SLA, throughput, dan status kesehatan klaster',
     ],
     skills: ['State Management', 'Service Monitoring', 'Distributed Nodes'],
-    github: 'https://github.com/username-anggota-3',
-    email: 'anggota3@mahasiswa.ac.id',
+    github: 'https://github.com/bredlobo/Tugas12_Cloud',
+  },
+  {
+    id: 3,
+    name: 'Bred Jonatan Lobo',
+    nim: '103012400399',
+    role: 'Cloud Architect & Deployment Lead',
+    initials: 'BJ',
+    accentColor: 'from-violet-600 to-purple-600',
+    badgeStyle: 'bg-violet-50 text-violet-700 ring-violet-600/20',
+    summary:
+      'Bertanggung jawab merancang topologi arsitektur front-end di jaringan Edge, mengonfigurasi pipeline CI/CD GitHub ke Vercel, serta memastikan routing SPA berjalan tanpa kendala.',
+    contributions: [
+      'Konfigurasi repositori GitHub, vercel.json rewrite, dan deployment produksi di Vercel',
+      'Penyusunan halaman Arsitektur Sistem & dokumentasi alur CI/CD',
+      'Pengujian performa build statis (npm run build) dan optimasi aset produksi',
+    ],
+    skills: ['Vercel Edge', 'CI/CD GitHub', 'Cloud Architecture'],
+    github: 'https://github.com/bredlobo',
   },
   {
     id: 4,
-    name: '[Nama Anggota 4]',
-    nim: '[NIM Anggota 4 — contoh: 220101004]',
-    role: '[Peran & Kontribusi — contoh: Quality Assurance & Technical Writer]',
-    initials: 'A4',
+    name: 'Muhammad Rafiul Izzah',
+    nim: '103012430004',
+    role: 'Quality Assurance & Technical Writer',
+    initials: 'MR',
     accentColor: 'from-amber-500 to-orange-600',
     badgeStyle: 'bg-amber-50 text-amber-700 ring-amber-600/20',
     summary:
@@ -90,7 +87,6 @@ export const teamMembers = [
       'Dokumentasi panduan instalasi lokal, verifikasi build, dan laporan pengujian',
     ],
     skills: ['QA Testing', 'Technical Docs', 'Web Accessibility'],
-    github: 'https://github.com/username-anggota-4',
-    email: 'anggota4@mahasiswa.ac.id',
+    github: 'https://github.com/bredlobo/Tugas12_Cloud',
   },
 ];
